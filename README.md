@@ -135,18 +135,6 @@ L ≈ 85.59
 
 plot.png
 
----
-
-# Структура проекта
-
-linear-programming-lab2/
-│
-├── linear-programming-lab2.py
-├── plot.png
-├── README.md
-├── requirements.txt
-└── .gitignore
-
 
 ---
 
